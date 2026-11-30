@@ -39,8 +39,6 @@ plans:
         value_budget: 12.0
       hy4-preview:
         value_budget: 6.0
-      kimi-k2.7-code:
-        value_budget: 12.0
       kimi-k3:
         value_budget: 3.0
       mimo-v2.6-flash:
@@ -51,8 +49,6 @@ plans:
         value_budget: 12.0
       minimax-m3.1-flash:
         value_budget: 4.0
-      step-5-preview:
-        value_budget: 3.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 3.0
@@ -67,18 +63,20 @@ plans:
         value_budget: 6.0
       hy4:
         value_budget: 12.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 3.0
       longcat-2.5:
         value_budget: 12.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 3.0
       text-embedding-3-small:
         value_budget: 2.0
       qwen3-embedding-8b:
         value_budget: 2.0
       gemini-embedding-2:
         value_budget: 2.0
+      hy4-flash:
+        value_budget: 20.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -109,8 +107,6 @@ plans:
         value_budget: 30.0
       hy4-preview:
         value_budget: 15.0
-      kimi-k2.7-code:
-        value_budget: 30.0
       kimi-k3:
         value_budget: 7.5
       mimo-v2.6-flash:
@@ -121,8 +117,6 @@ plans:
         value_budget: 30.0
       minimax-m3.1-flash:
         value_budget: 10.0
-      step-5-preview:
-        value_budget: 7.5
       beam-free: {}
       qwen3.8-max:
         value_budget: 7.5
@@ -137,18 +131,20 @@ plans:
         value_budget: 15.0
       hy4:
         value_budget: 30.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 7.5
       longcat-2.5:
         value_budget: 30.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 7.5
       text-embedding-3-small:
         value_budget: 5.0
       qwen3-embedding-8b:
         value_budget: 5.0
       gemini-embedding-2:
         value_budget: 5.0
+      hy4-flash:
+        value_budget: 50.0
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -179,8 +175,6 @@ plans:
         value_budget: 60.0
       hy4-preview:
         value_budget: 30.0
-      kimi-k2.7-code:
-        value_budget: 60.0
       kimi-k3:
         value_budget: 15.0
       mimo-v2.6-flash:
@@ -191,8 +185,6 @@ plans:
         value_budget: 60.0
       minimax-m3.1-flash:
         value_budget: 20.0
-      step-5-preview:
-        value_budget: 15.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 15.0
@@ -207,24 +199,26 @@ plans:
         value_budget: 30.0
       hy4:
         value_budget: 60.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 15.0
       longcat-2.5:
         value_budget: 60.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 15.0
       text-embedding-3-small:
         value_budget: 10.0
       qwen3-embedding-8b:
         value_budget: 10.0
       gemini-embedding-2:
         value_budget: 10.0
+      hy4-flash:
+        value_budget: 100.0
   price:
     amount: 10.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-11-25'
+  date: '2026-11-30'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -264,8 +258,6 @@ plans:
         value_budget: 48.0
       hy4-preview:
         value_budget: 24.0
-      kimi-k2.7-code:
-        value_budget: 36.0
       kimi-k3:
         value_budget: 12.0
       mimo-v2.6-flash:
@@ -276,8 +268,6 @@ plans:
         value_budget: 36.0
       minimax-m3.1-flash:
         value_budget: 16.0
-      step-5-preview:
-        value_budget: 12.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 12.0
@@ -292,18 +282,20 @@ plans:
         value_budget: 24.0
       hy4:
         value_budget: 48.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 12.0
       longcat-2.5:
         value_budget: 48.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 12.0
       text-embedding-3-small:
         value_budget: 8.0
       qwen3-embedding-8b:
         value_budget: 8.0
       gemini-embedding-2:
         value_budget: 8.0
+      hy4-flash:
+        value_budget: 40.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -334,8 +326,6 @@ plans:
         value_budget: 120.0
       hy4-preview:
         value_budget: 60.0
-      kimi-k2.7-code:
-        value_budget: 90.0
       kimi-k3:
         value_budget: 30.0
       mimo-v2.6-flash:
@@ -346,8 +336,6 @@ plans:
         value_budget: 90.0
       minimax-m3.1-flash:
         value_budget: 40.0
-      step-5-preview:
-        value_budget: 30.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 30.0
@@ -362,18 +350,20 @@ plans:
         value_budget: 60.0
       hy4:
         value_budget: 120.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 30.0
       longcat-2.5:
         value_budget: 120.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 30.0
       text-embedding-3-small:
         value_budget: 20.0
       qwen3-embedding-8b:
         value_budget: 20.0
       gemini-embedding-2:
         value_budget: 20.0
+      hy4-flash:
+        value_budget: 100.0
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -404,8 +394,6 @@ plans:
         value_budget: 240.0
       hy4-preview:
         value_budget: 120.0
-      kimi-k2.7-code:
-        value_budget: 180.0
       kimi-k3:
         value_budget: 60.0
       mimo-v2.6-flash:
@@ -416,8 +404,6 @@ plans:
         value_budget: 180.0
       minimax-m3.1-flash:
         value_budget: 80.0
-      step-5-preview:
-        value_budget: 60.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 60.0
@@ -432,24 +418,26 @@ plans:
         value_budget: 120.0
       hy4:
         value_budget: 240.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 60.0
       longcat-2.5:
         value_budget: 240.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 60.0
       text-embedding-3-small:
         value_budget: 40.0
       qwen3-embedding-8b:
         value_budget: 40.0
       gemini-embedding-2:
         value_budget: 40.0
+      hy4-flash:
+        value_budget: 200.0
   price:
     amount: 40.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-11-25'
+  date: '2026-11-30'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -489,8 +477,6 @@ plans:
         value_budget: 13.0
       hy4-preview:
         value_budget: 7.0
-      kimi-k2.7-code:
-        value_budget: 13.0
       kimi-k3:
         value_budget: 4.0
       mimo-v2.6-flash:
@@ -501,8 +487,6 @@ plans:
         value_budget: 13.0
       minimax-m3.1-flash:
         value_budget: 5.0
-      step-5-preview:
-        value_budget: 4.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 4.0
@@ -517,18 +501,20 @@ plans:
         value_budget: 7.0
       hy4:
         value_budget: 13.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 4.0
       longcat-2.5:
         value_budget: 13.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 4.0
       text-embedding-3-small:
         value_budget: 3.0
       qwen3-embedding-8b:
         value_budget: 3.0
       gemini-embedding-2:
         value_budget: 3.0
+      hy4-flash:
+        value_budget: 21.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -559,8 +545,6 @@ plans:
         value_budget: 32.5
       hy4-preview:
         value_budget: 17.5
-      kimi-k2.7-code:
-        value_budget: 32.5
       kimi-k3:
         value_budget: 10.0
       mimo-v2.6-flash:
@@ -571,8 +555,6 @@ plans:
         value_budget: 32.5
       minimax-m3.1-flash:
         value_budget: 12.5
-      step-5-preview:
-        value_budget: 10.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 10.0
@@ -587,18 +569,20 @@ plans:
         value_budget: 17.5
       hy4:
         value_budget: 32.5
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 10.0
       longcat-2.5:
         value_budget: 32.5
-      hungerg-free: {}
+      step-5:
+        value_budget: 10.0
       text-embedding-3-small:
         value_budget: 7.5
       qwen3-embedding-8b:
         value_budget: 7.5
       gemini-embedding-2:
         value_budget: 7.5
+      hy4-flash:
+        value_budget: 52.5
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -629,8 +613,6 @@ plans:
         value_budget: 65.0
       hy4-preview:
         value_budget: 35.0
-      kimi-k2.7-code:
-        value_budget: 65.0
       kimi-k3:
         value_budget: 20.0
       mimo-v2.6-flash:
@@ -641,8 +623,6 @@ plans:
         value_budget: 65.0
       minimax-m3.1-flash:
         value_budget: 25.0
-      step-5-preview:
-        value_budget: 20.0
       beam-free: {}
       qwen3.8-max:
         value_budget: 20.0
@@ -657,24 +637,26 @@ plans:
         value_budget: 35.0
       hy4:
         value_budget: 65.0
-      hy4-flash-free: {}
       qwen4-max:
         value_budget: 20.0
       longcat-2.5:
         value_budget: 65.0
-      hungerg-free: {}
+      step-5:
+        value_budget: 20.0
       text-embedding-3-small:
         value_budget: 15.0
       qwen3-embedding-8b:
         value_budget: 15.0
       gemini-embedding-2:
         value_budget: 15.0
+      hy4-flash:
+        value_budget: 105.0
   price:
     amount: 20.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-11-25'
+  date: '2026-11-30'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -766,12 +748,12 @@ offerings:
   api_type: gemini
   base_url: https://opencode.ai/inference/go/google/v1beta
   prices:
-    input: 2.0
-    cached_input: 0.1
-    output: 10.0
+    input: 4.0
+    cached_input: 0.2
+    output: 20.0
     status: published
     source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
+    date: '2026-11-30'
 - model: gemini-embedding-2
   model_id: gemini-embedding-2
   api_type: openai
@@ -856,17 +838,6 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
-- model: hungerg
-  model_id: hungerg-free
-  api_type: openai
-  base_url: https://opencode.ai/inference/go/openai/v1
-  prices:
-    input: 0.0
-    cached_input: 0.0
-    output: 0.0
-    status: published
-    source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
 - model: hy3
   model_id: hy3
   api_type: openai
@@ -890,16 +861,16 @@ offerings:
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
 - model: hy4-flash
-  model_id: hy4-flash-free
+  model_id: hy4-flash
   api_type: openai
   base_url: https://opencode.ai/inference/go/openai/v1
   prices:
-    input: 0.0
-    cached_input: 0.0
-    output: 0.0
+    input: 0.07
+    cached_input: 0.003
+    output: 0.281
     status: published
     source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
+    date: '2026-11-30'
 - model: hy4-preview
   model_id: hy4-preview
   api_type: openai
@@ -919,17 +890,6 @@ offerings:
     input: 0.0
     cached_input: 0.0
     output: 0.0
-    status: published
-    source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
-- model: kimi-k2.7-code
-  model_id: kimi-k2.7-code
-  api_type: openai
-  base_url: https://opencode.ai/inference/go/openai/v1
-  prices:
-    input: 0.95
-    cached_input: 0.19
-    output: 4.0
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
@@ -1104,8 +1064,8 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
-- model: step-5-preview
-  model_id: step-5-preview
+- model: step-5
+  model_id: step-5
   api_type: openai
   base_url: https://opencode.ai/inference/go/openai/v1
   prices:
@@ -1114,7 +1074,7 @@ offerings:
     output: 2.7
     status: published
     source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
+    date: '2026-11-30'
 - model: text-embedding-3-small
   model_id: text-embedding-3-small
   api_type: openai
