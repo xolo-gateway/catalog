@@ -96,7 +96,7 @@ A misread page must never become a price. The `refresh` workflow runs every day 
 - **Frozen pages.** The scrapers are tested on copies of the pages they read (`tools/fixtures`), including pages altered to break each rule.
 - **Determinism.** A second run on the same day must read exactly the same.
 - **Validation.** The catalog validates against its schemas and cross-references.
-- **Plausibility guard** (`tools/guard.py`). The change is held for review when a price moves by more than 30%, appears, vanishes or turns free, when an offering, a plan or a provider disappears, when an offering changes API, when a plan budget moves by more than 30% or turns limited or unlimited, when more than 5 offerings appear at once, or when an existing model file is edited.
+- **Plausibility guard** (`tools/guard.py`). The change is held for review when a token or plan price appears, vanishes or turns free or paid, when a plan price changes period, when an offering, a plan or a provider disappears, when an offering changes API, when a plan budget moves by more than 30% or turns limited or unlimited, when more than 5 offerings appear at once, or when an existing model file is edited. A token or plan price moving by any amount is not held: promotions halve or double a price overnight.
 
 When a safeguard does not hold, the pull request stays open, its description says which safeguard failed and lists each implausible change, and any auto-merge an earlier run enabled is cancelled. Only the daily refresh pull request can merge on its own; every other pull request is merged by a maintainer.
 

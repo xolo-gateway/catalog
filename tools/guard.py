@@ -4,12 +4,14 @@
     python3 tools/guard.py --base origin/main [--github-output FILE]
 
 Compares the working tree with the catalog at the base revision. A change
-a scraper could make by misreading a page is held for review: a price that
-moves by more than MAX_PRICE_CHANGE, a price appearing or vanishing, an
-offering, provider or plan disappearing, an offering changing API, a plan
-budget moving by more than MAX_BUDGET_CHANGE or turning limited/unlimited,
-too many offerings appearing at once, or an existing model file edited
-(scrapers only create stubs). Anything else is safe to merge.
+a scraper could make by misreading a page is held for review: a token or
+plan price appearing, vanishing or turning free or paid, a plan price
+changing period, an offering, provider or plan
+disappearing, an offering changing API, a plan budget moving by more than
+MAX_BUDGET_CHANGE or turning limited/unlimited, too many offerings
+appearing at once, or an existing model file edited (scrapers only create
+stubs). Anything else is safe to merge, a price moving
+by any amount included: promotions halve or double a price overnight.
 
 Exits 0 when safe, 2 when a review is needed; prints the reasons either way.
 """
@@ -24,7 +26,6 @@ import yaml
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from catalog import ROOT, StringDatesLoader, load_yaml  # noqa: E402
 
-MAX_PRICE_CHANGE = 0.30
 MAX_BUDGET_CHANGE = 0.30
 MAX_NEW_OFFERINGS = 5
 PRICE_FIELDS = ("input", "cached_input", "cache_write", "output")
@@ -62,15 +63,13 @@ def relative(before, after):
     return abs(after - before) / abs(before)
 
 
-def compare_prices(where, before, after, reasons):
-    for field in PRICE_FIELDS:
+def compare_prices(where, before, after, reasons, fields=PRICE_FIELDS):
+    for field in fields:
         b, a = before.get(field), after.get(field)
         if (b is None) != (a is None):
             reasons.append(f"{where}: {field} {'appears' if b is None else 'vanishes'} ({b} → {a})")
         elif b is not None and (b == 0) != (a == 0):
             reasons.append(f"{where}: {field} turns {'free' if a == 0 else 'paid'} ({b} → {a})")
-        elif b is not None and relative(b, a) > MAX_PRICE_CHANGE:
-            reasons.append(f"{where}: {field} moves by {relative(b, a):.0%} ({b} → {a})")
     for kind in ("tiers", "peak"):
         b, a = before.get(kind) or [], after.get(kind) or []
         if len(b) != len(a):
@@ -115,8 +114,11 @@ def compare_providers(before, after, reasons):
             reasons.append(f"{path}: plan {plan_id} disappears")
         for plan_id in sorted(set(old_plans) & set(new_plans)):
             o, n = old_plans[plan_id], new_plans[plan_id]
-            if (o.get("price") or {}).get("amount") != (n.get("price") or {}).get("amount"):
-                reasons.append(f"{path}: plan {plan_id} price changes")
+            # The amount moves freely, as a token price does; its period does not.
+            op, np_ = o.get("price") or {}, n.get("price") or {}
+            compare_prices(f"{path}: plan {plan_id}", {"price": op.get("amount")}, {"price": np_.get("amount")}, reasons, ("price",))
+            if op and np_ and op.get("period") != np_.get("period"):
+                reasons.append(f"{path}: plan {plan_id} price period {op.get('period')} → {np_.get('period')}")
             old_constraints = {c["label"]: c for c in o.get("constraints") or []}
             new_constraints = {c["label"]: c for c in n.get("constraints") or []}
             if set(old_constraints) != set(new_constraints):
