@@ -764,11 +764,11 @@ def mistral_model(obj):
     slug = obj.get("slug")
     if not isinstance(slug, str) or not MISTRAL_NAME.match(slug):
         raise ParseError(f"Mistral: unreadable model slug {slug!r}")
-    title, status, names = obj.get("name"), obj.get("status"), obj.get("modelIds")
-    if isinstance(status, str):
-        status = status.casefold()
+    title, stated, names = obj.get("name"), obj.get("status"), obj.get("modelIds")
+    status = stated.casefold() if isinstance(stated, str) else stated
+    # The error quotes the status as the page wrote it.
     if status not in MISTRAL_STATUSES:
-        raise ParseError(f"Mistral {slug}: unknown status {status!r}")
+        raise ParseError(f"Mistral {slug}: unknown status {stated!r}")
     # Nothing else of a retired model is read: whatever it states, it is
     # not one to import.
     if status == "retired":
