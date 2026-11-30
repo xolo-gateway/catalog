@@ -695,7 +695,9 @@ MISTRAL_SOURCE = MISTRAL_DOCS + "/models"
 # not a catalog that shrank overnight.
 MISTRAL_MIN_LISTED = 20
 MISTRAL_MIN_PRICED = 10
-MISTRAL_STATUSES = {"GA", "PublicPreview", "Deprecated", "Retired"}
+# The page has written them capitalized (Deprecated) and camel-cased
+# (deprecated): they are compared without case.
+MISTRAL_STATUSES = {"ga", "publicpreview", "deprecated", "retired"}
 # The API a model is called through decides what Xolo can import: chat
 # completions, or embeddings priced on input only.
 MISTRAL_KINDS = {"chat-completions": "completion", "embeddings": "embeddings"}
@@ -762,12 +764,14 @@ def mistral_model(obj):
     slug = obj.get("slug")
     if not isinstance(slug, str) or not MISTRAL_NAME.match(slug):
         raise ParseError(f"Mistral: unreadable model slug {slug!r}")
-    title, status, names = obj.get("name"), obj.get("status"), obj.get("modelIds")
+    title, stated, names = obj.get("name"), obj.get("status"), obj.get("modelIds")
+    status = stated.casefold() if isinstance(stated, str) else stated
+    # The error quotes the status as the page wrote it.
     if status not in MISTRAL_STATUSES:
-        raise ParseError(f"Mistral {slug}: unknown status {status!r}")
+        raise ParseError(f"Mistral {slug}: unknown status {stated!r}")
     # Nothing else of a retired model is read: whatever it states, it is
     # not one to import.
-    if status == "Retired":
+    if status == "retired":
         return None
     if not isinstance(title, str) or not title.strip():
         raise ParseError(f"Mistral {slug}: the model has no name")
@@ -776,7 +780,7 @@ def mistral_model(obj):
     # A model without an API name is one the API does not serve.
     if not names:
         return None
-    if status == "Deprecated":
+    if status == "deprecated":
         return {"names": names, "deprecated": True}
 
     features = obj.get("features")
