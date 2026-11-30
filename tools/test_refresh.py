@@ -366,6 +366,11 @@ class GuardTest(unittest.TestCase):
         guard.compare_providers(before, after, reasons)
         self.assertTrue(any("b disappears" in r for r in reasons))
 
+    def test_an_appearing_provider_needs_a_review(self):
+        reasons = []
+        guard.compare_providers({}, {"providers/p.yaml": {"offerings": [{"model_id": "a", "prices": self.prices()}]}}, reasons)
+        self.assertTrue(any("p.yaml: the provider appears" in r for r in reasons))
+
     def test_an_edited_model_file_needs_a_review(self):
         reasons = []
         guard.compare_models({"models/m.yaml": {"id": "m", "name": "M"}}, {"models/m.yaml": {"id": "m", "name": "N"}}, reasons)
