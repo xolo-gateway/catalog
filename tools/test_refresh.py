@@ -459,13 +459,17 @@ class MistralTest(CatalogCopy):
         before = self.scrape()
         listed = self.change(self.listed(), "mistral-large-4-0", status="retired")
         self.change(listed, "codestral-25-08", status="deprecated", modelIds=["codestral-2599"])
-        self.change(listed, "mistral-small-4-0-26-03", status="ga")
-        self.change(listed, "deepseek-v4-flash-1017", status="publicPreview")
+        # A new price shows the model read again: a model taken for
+        # deprecated would keep its last one.
+        for slug, status in (("mistral-small-4-0-26-03", "ga"), ("deepseek-v4-flash-1017", "publicPreview")):
+            for m in self.copies(listed, slug):
+                m["status"] = status
+                m["pricing"][0]["priceUsd"] *= 2
         offers = self.scrape(listed)
         self.assertNotIn("mistral-large-4", offers)
         self.assertNotIn("codestral-2599", offers)
         for model_id in ("mistral-small-2603", "deepseek-v4-1-flash-1017"):
-            self.assertEqual(offers[model_id], before[model_id])
+            self.assertNotEqual(offers[model_id]["prices"], before[model_id]["prices"])
 
     def test_quotes_an_unknown_status_as_the_page_wrote_it(self):
         with self.assertRaisesRegex(refresh.ParseError, "unknown status 'Sunset'"):
