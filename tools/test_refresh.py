@@ -324,6 +324,9 @@ class GuardTest(unittest.TestCase):
             self.assertEqual(self.check(self.prices(), self.prices(input=value)), [])
         self.assertEqual(self.check(self.prices(tiers=[{"above_input_tokens": 200000, **self.prices()}]),
                                     self.prices(tiers=[{"above_input_tokens": 200000, **self.prices(output=4.0)}])), [])
+        peak = {"hours": [{"from": "09:00", "to": "18:00"}], "timezone": "UTC"}
+        self.assertEqual(self.check(self.prices(peak=[{**peak, **self.prices()}]),
+                                    self.prices(peak=[{**peak, **self.prices(output=4.0)}])), [])
 
     def test_a_price_turning_free_or_paid_needs_a_review(self):
         self.assertTrue(self.check(self.prices(), self.prices(input=0.0)))

@@ -90,13 +90,13 @@ A value that did not change keeps its date, unless it is older than 30 days, whe
 
 ### Safeguards
 
-A misread page must never become a price. The `refresh` workflow runs every day and opens one pull request when a provider changed something. That pull request merges on its own only when every safeguard holds:
+A misread page must never invent or drop a price, nor turn one free or paid. The `refresh` workflow runs every day and opens one pull request when a provider changed something. That pull request merges on its own only when every safeguard holds:
 
 - **Strict reading.** Each scraper expects its tables, columns, cell formats, price qualifiers (tiers, peak hours, discounts) and endpoints exactly. Anything else (an unreadable price, a missing column, a model priced but without an endpoint, a row of the wrong length) fails that source, which then writes nothing at all.
 - **Frozen pages.** The scrapers are tested on copies of the pages they read (`tools/fixtures`), including pages altered to break each rule.
 - **Determinism.** A second run on the same day must read exactly the same.
 - **Validation.** The catalog validates against its schemas and cross-references.
-- **Plausibility guard** (`tools/guard.py`). The change is held for review when a token or plan price appears, vanishes or turns free or paid, when a plan price changes period, when an offering, a plan or a provider disappears, when an offering changes API, when a plan budget moves by more than 30% or turns limited or unlimited, when more than 5 offerings appear at once, or when an existing model file is edited. A token or plan price moving by any amount is not held: promotions halve or double a price overnight.
+- **Plausibility guard** (`tools/guard.py`). The change is held for review when a token or plan price appears, vanishes or turns free or paid, when a plan price changes period, when an offering, a plan or a provider disappears, when an offering changes API, when a plan budget moves by more than 30% or turns limited or unlimited, when more than 5 offerings appear at once, or when an existing model file is edited. A token or plan price moving by any amount is not held: promotions halve or double a price overnight. A magnitude misread (a shifted decimal, a price per token read for a price per million) passes as well, since nothing tells it from a promotion: compare the daily pull request with the provider's page.
 
 When a safeguard does not hold, the pull request stays open, its description says which safeguard failed and lists each implausible change, and any auto-merge an earlier run enabled is cancelled. Only the daily refresh pull request can merge on its own; every other pull request is merged by a maintainer.
 
