@@ -6,12 +6,12 @@
 Compares the working tree with the catalog at the base revision. A change
 a scraper could make by misreading a page is held for review: a token or
 plan price appearing, vanishing or turning free or paid, a plan price
-changing period, an offering, provider or plan
-disappearing, an offering changing API, a plan budget moving by more than
-MAX_BUDGET_CHANGE or turning limited/unlimited, too many offerings
-appearing at once, or an existing model file edited (scrapers only create
-stubs). Anything else is safe to merge, a price moving
-by any amount included: promotions halve or double a price overnight.
+changing period, an offering, provider or plan disappearing, an offering
+changing API, a plan budget moving by more than MAX_BUDGET_CHANGE or
+turning limited/unlimited, too many offerings appearing at once, or an
+existing model file edited (scrapers only create stubs). Anything else is
+safe to merge, a price moving by any amount included: promotions halve or
+double a price overnight.
 
 Exits 0 when safe, 2 when a review is needed; prints the reasons either way.
 """
