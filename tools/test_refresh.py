@@ -318,13 +318,46 @@ class GuardTest(unittest.TestCase):
         guard.compare_prices("x", before, after, reasons)
         return reasons
 
-    def test_small_price_moves_are_safe(self):
-        self.assertEqual(self.check(self.prices(), self.prices(input=1.1)), [])
+    def test_price_moves_of_any_size_are_safe(self):
+        # Promotions halve or double a price overnight.
+        for value in (1.1, 2.0, 0.5, 10.0):
+            self.assertEqual(self.check(self.prices(), self.prices(input=value)), [])
+        self.assertEqual(self.check(self.prices(tiers=[{"above_input_tokens": 200000, **self.prices()}]),
+                                    self.prices(tiers=[{"above_input_tokens": 200000, **self.prices(output=4.0)}])), [])
+        peak = {"hours": [{"from": "09:00", "to": "18:00"}], "timezone": "UTC"}
+        self.assertEqual(self.check(self.prices(peak=[{**peak, **self.prices()}]),
+                                    self.prices(peak=[{**peak, **self.prices(output=4.0)}])), [])
 
-    def test_large_price_moves_need_a_review(self):
-        self.assertTrue(self.check(self.prices(), self.prices(input=2.0)))
+    def test_a_price_turning_free_or_paid_needs_a_review(self):
         self.assertTrue(self.check(self.prices(), self.prices(input=0.0)))
+        self.assertTrue(self.check(self.prices(input=0.0), self.prices()))
+
+    def test_a_price_appearing_or_vanishing_needs_a_review(self):
         self.assertTrue(self.check(self.prices(), {"output": 2.0}))
+        self.assertTrue(self.check(self.prices(), self.prices(cached_input=0.1)))
+
+    def plan_reasons(self, before, after):
+        def provider(price):
+            plan = {"id": "go", "constraints": []}
+            if price is not None:
+                plan["price"] = price
+            return {"providers/p.yaml": {"plans": [plan]}}
+        reasons = []
+        guard.compare_providers(provider(before), provider(after), reasons)
+        return reasons
+
+    def test_a_plan_price_moving_by_any_amount_is_safe(self):
+        month = {"amount": 10.0, "period": "month"}
+        for amount in (5.0, 20.0, 100.0):
+            self.assertEqual(self.plan_reasons(month, {**month, "amount": amount}), [])
+
+    def test_a_plan_price_turning_free_appearing_or_changing_period_needs_a_review(self):
+        month = {"amount": 10.0, "period": "month"}
+        self.assertTrue(self.plan_reasons(month, {**month, "amount": 0.0}))
+        self.assertTrue(self.plan_reasons({**month, "amount": 0.0}, month))
+        self.assertTrue(self.plan_reasons(None, month))
+        self.assertTrue(self.plan_reasons(month, None))
+        self.assertTrue(self.plan_reasons(month, {**month, "period": "year"}))
 
     def test_a_vanishing_offering_needs_a_review(self):
         before = {"providers/p.yaml": {"offerings": [{"model_id": "a", "prices": self.prices()}, {"model_id": "b", "prices": self.prices()}]}}
