@@ -455,6 +455,13 @@ class MistralTest(CatalogCopy):
         listed = self.change(self.listed(), "mistral-next", name=None, modelIds=["Not An ID"])
         self.assertIn("mistral-large-4", self.scrape(listed))
 
+    def test_reads_a_status_whatever_its_case(self):
+        listed = self.change(self.listed(), "mistral-large-4-0", status="retired")
+        self.change(listed, "codestral-25-08", status="deprecated", modelIds=["codestral-2599"])
+        offers = self.scrape(listed)
+        self.assertNotIn("mistral-large-4", offers)
+        self.assertNotIn("codestral-2599", offers)
+
     def test_refuses_an_unknown_status(self):
         self.refuses(self.change(self.listed(), "mistral-large-4-0", status="Sunset"))
 
