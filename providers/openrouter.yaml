@@ -9,12 +9,12 @@ offerings:
 - model: deepseek-v4-pro
   model_id: deepseek/deepseek-v4-pro
   prices:
-    input: 1.29
-    cached_input: 0.113
-    output: 2.58
+    input: 1.488
+    cached_input: 0.135
+    output: 2.976
     status: estimated
     source: https://openrouter.ai/api/v1/models/deepseek/deepseek-v4-pro/endpoints
-    date: '2026-11-25'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -33,12 +33,12 @@ offerings:
 - model: deepseek-v4.1-flash
   model_id: deepseek/deepseek-v4.1-flash
   prices:
-    input: 0.1975
-    cached_input: 0.0065
-    output: 0.725
+    input: 0.2125
+    cached_input: 0.006
+    output: 0.876
     status: estimated
     source: https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints
-    date: '2026-11-30'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -57,13 +57,13 @@ offerings:
 - model: gemini-4-argon
   model_id: google/gemini-4-argon
   prices:
-    input: 2.0
-    cached_input: 0.1
-    cache_write: 0.1875
-    output: 10.0
+    input: 4.0
+    cached_input: 0.2
+    cache_write: 0.375
+    output: 20.0
     status: estimated
     source: https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints
-    date: '2026-11-02'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -111,7 +111,7 @@ offerings:
     output: 4.25
     status: estimated
     source: https://openrouter.ai/api/v1/models/meta/muse-spark-1.2/endpoints
-    date: '2026-10-31'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -135,7 +135,7 @@ offerings:
     output: 4.25
     status: estimated
     source: https://openrouter.ai/api/v1/models/meta/muse-spark-1.3/endpoints
-    date: '2026-10-31'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -154,12 +154,12 @@ offerings:
 - model: minimax-m3
   model_id: minimax/minimax-m3
   prices:
-    input: 0.29
-    cached_input: 0.058
-    output: 1.15
+    input: 0.3
+    cached_input: 0.06
+    output: 1.2
     status: estimated
     source: https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints
-    date: '2026-11-30'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -183,7 +183,7 @@ offerings:
     output: 0.6
     status: estimated
     source: https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints
-    date: '2026-10-31'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -202,12 +202,12 @@ offerings:
 - model: kimi-k2.7-code
   model_id: moonshotai/kimi-k2.7-code
   prices:
-    input: 0.78583
-    cached_input: 0.164965
-    output: 3.65
+    input: 0.85916
+    cached_input: 0.17993
+    output: 3.8
     status: estimated
     source: https://openrouter.ai/api/v1/models/moonshotai/kimi-k2.7-code/endpoints
-    date: '2026-11-30'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -330,7 +330,7 @@ offerings:
     output: 1.28
     status: estimated
     source: https://openrouter.ai/api/v1/models/qwen/qwen3.7-plus/endpoints
-    date: '2026-10-31'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -397,12 +397,12 @@ offerings:
 - model: hy3
   model_id: tencent/hy3
   prices:
-    input: 0.0825
-    cached_input: 0.020625
-    output: 0.33
+    input: 0.132
+    cached_input: 0.033
+    output: 0.528
     status: estimated
     source: https://openrouter.ai/api/v1/models/tencent/hy3/endpoints
-    date: '2026-11-25'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -426,7 +426,7 @@ offerings:
     output: 2.501
     status: estimated
     source: https://openrouter.ai/api/v1/models/tencent/hy4-preview/endpoints
-    date: '2026-10-31'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -450,7 +450,7 @@ offerings:
     output: 6.0
     status: estimated
     source: https://openrouter.ai/api/v1/models/x-ai/grok-4.7/endpoints
-    date: '2026-10-31'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -565,12 +565,12 @@ offerings:
 - model: glm-5.2
   model_id: z-ai/glm-5.2
   prices:
-    input: 0.84
-    cached_input: 0.14
-    output: 3.52
+    input: 1.043
+    cached_input: 0.148
+    output: 4.4
     status: estimated
     source: https://openrouter.ai/api/v1/models/z-ai/glm-5.2/endpoints
-    date: '2026-11-30'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -589,12 +589,12 @@ offerings:
 - model: glm-5.3
   model_id: z-ai/glm-5.3
   prices:
-    input: 1.12
-    cached_input: 0.169
-    output: 3.74
+    input: 1.05
+    cached_input: 0.154
+    output: 3.78
     status: estimated
     source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints
-    date: '2026-11-30'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -613,12 +613,12 @@ offerings:
 - model: glm-5.3-flash
   model_id: z-ai/glm-5.3-flash
   prices:
-    input: 0.12
+    input: 0.14
     cached_input: 0.03
-    output: 0.4
+    output: 0.5
     status: estimated
     source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints
-    date: '2026-11-30'
+    date: '2026-12-04'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -630,7 +630,7 @@ offerings:
     source: https://openrouter.ai/api/v1/models
     date: '2026-11-30'
   output_window:
-    value: 131072
+    value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2026-12-04'
