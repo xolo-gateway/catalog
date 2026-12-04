@@ -13,7 +13,7 @@ plans:
     label: 5h
     duration: 5h
     scope: shared
-    value_budget: 12.0
+    value_budget: 3.0
     model_budgets:
       deepseek-v4.1-flash:
         value_budget: 20.0
@@ -49,7 +49,6 @@ plans:
         value_budget: 12.0
       minimax-m3.1-flash:
         value_budget: 4.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 3.0
       qwen3.8-flash:
@@ -60,7 +59,7 @@ plans:
         value_budget: 12.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 6.0
+        value_budget: 3.0
       hy4:
         value_budget: 12.0
       qwen4-max:
@@ -77,11 +76,16 @@ plans:
         value_budget: 2.0
       hy4-flash:
         value_budget: 20.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 3.0
+      minimax-m4:
+        value_budget: 3.0
   - kind: rolling_window
     label: weekly
     duration: 168h
     scope: shared
-    value_budget: 30.0
+    value_budget: 7.5
     model_budgets:
       deepseek-v4.1-flash:
         value_budget: 50.0
@@ -117,7 +121,6 @@ plans:
         value_budget: 30.0
       minimax-m3.1-flash:
         value_budget: 10.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 7.5
       qwen3.8-flash:
@@ -128,7 +131,7 @@ plans:
         value_budget: 30.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 15.0
+        value_budget: 7.5
       hy4:
         value_budget: 30.0
       qwen4-max:
@@ -145,11 +148,16 @@ plans:
         value_budget: 5.0
       hy4-flash:
         value_budget: 50.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 7.5
+      minimax-m4:
+        value_budget: 7.5
   - kind: rolling_window
     label: monthly
     duration: 720h
     scope: shared
-    value_budget: 60.0
+    value_budget: 15.0
     model_budgets:
       deepseek-v4.1-flash:
         value_budget: 100.0
@@ -185,7 +193,6 @@ plans:
         value_budget: 60.0
       minimax-m3.1-flash:
         value_budget: 20.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 15.0
       qwen3.8-flash:
@@ -196,7 +203,7 @@ plans:
         value_budget: 60.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 30.0
+        value_budget: 15.0
       hy4:
         value_budget: 60.0
       qwen4-max:
@@ -213,12 +220,17 @@ plans:
         value_budget: 10.0
       hy4-flash:
         value_budget: 100.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 15.0
+      minimax-m4:
+        value_budget: 15.0
   price:
     amount: 10.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-11-30'
+  date: '2026-12-04'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -268,7 +280,6 @@ plans:
         value_budget: 36.0
       minimax-m3.1-flash:
         value_budget: 16.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 12.0
       qwen3.8-flash:
@@ -279,7 +290,7 @@ plans:
         value_budget: 24.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 24.0
+        value_budget: 12.0
       hy4:
         value_budget: 48.0
       qwen4-max:
@@ -296,6 +307,11 @@ plans:
         value_budget: 8.0
       hy4-flash:
         value_budget: 40.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 12.0
+      minimax-m4:
+        value_budget: 12.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -336,7 +352,6 @@ plans:
         value_budget: 90.0
       minimax-m3.1-flash:
         value_budget: 40.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 30.0
       qwen3.8-flash:
@@ -347,7 +362,7 @@ plans:
         value_budget: 60.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 60.0
+        value_budget: 30.0
       hy4:
         value_budget: 120.0
       qwen4-max:
@@ -364,6 +379,11 @@ plans:
         value_budget: 20.0
       hy4-flash:
         value_budget: 100.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 30.0
+      minimax-m4:
+        value_budget: 30.0
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -404,7 +424,6 @@ plans:
         value_budget: 180.0
       minimax-m3.1-flash:
         value_budget: 80.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 60.0
       qwen3.8-flash:
@@ -415,7 +434,7 @@ plans:
         value_budget: 120.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 120.0
+        value_budget: 60.0
       hy4:
         value_budget: 240.0
       qwen4-max:
@@ -432,12 +451,17 @@ plans:
         value_budget: 40.0
       hy4-flash:
         value_budget: 200.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 60.0
+      minimax-m4:
+        value_budget: 60.0
   price:
     amount: 40.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-11-30'
+  date: '2026-12-04'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -451,7 +475,7 @@ plans:
     label: 5h
     duration: 5h
     scope: shared
-    value_budget: 13.0
+    value_budget: 4.0
     model_budgets:
       deepseek-v4.1-flash:
         value_budget: 21.0
@@ -487,7 +511,6 @@ plans:
         value_budget: 13.0
       minimax-m3.1-flash:
         value_budget: 5.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 4.0
       qwen3.8-flash:
@@ -498,7 +521,7 @@ plans:
         value_budget: 13.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 7.0
+        value_budget: 4.0
       hy4:
         value_budget: 13.0
       qwen4-max:
@@ -515,11 +538,16 @@ plans:
         value_budget: 3.0
       hy4-flash:
         value_budget: 21.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 4.0
+      minimax-m4:
+        value_budget: 4.0
   - kind: rolling_window
     label: weekly
     duration: 168h
     scope: shared
-    value_budget: 32.5
+    value_budget: 10.0
     model_budgets:
       deepseek-v4.1-flash:
         value_budget: 52.5
@@ -555,7 +583,6 @@ plans:
         value_budget: 32.5
       minimax-m3.1-flash:
         value_budget: 12.5
-      beam-free: {}
       qwen3.8-max:
         value_budget: 10.0
       qwen3.8-flash:
@@ -566,7 +593,7 @@ plans:
         value_budget: 32.5
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 17.5
+        value_budget: 10.0
       hy4:
         value_budget: 32.5
       qwen4-max:
@@ -583,11 +610,16 @@ plans:
         value_budget: 7.5
       hy4-flash:
         value_budget: 52.5
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 10.0
+      minimax-m4:
+        value_budget: 10.0
   - kind: rolling_window
     label: monthly
     duration: 720h
     scope: shared
-    value_budget: 65.0
+    value_budget: 20.0
     model_budgets:
       deepseek-v4.1-flash:
         value_budget: 105.0
@@ -623,7 +655,6 @@ plans:
         value_budget: 65.0
       minimax-m3.1-flash:
         value_budget: 25.0
-      beam-free: {}
       qwen3.8-max:
         value_budget: 20.0
       qwen3.8-flash:
@@ -634,7 +665,7 @@ plans:
         value_budget: 65.0
       iceman-contributor-free: {}
       gemini-4-argon:
-        value_budget: 35.0
+        value_budget: 20.0
       hy4:
         value_budget: 65.0
       qwen4-max:
@@ -651,12 +682,17 @@ plans:
         value_budget: 15.0
       hy4-flash:
         value_budget: 105.0
+      beam-contributor: {}
+      glm-5.4:
+        value_budget: 20.0
+      minimax-m4:
+        value_budget: 20.0
   price:
     amount: 20.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-11-30'
+  date: '2026-12-04'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -665,7 +701,7 @@ plans:
     is free for a limited time.'
 offerings:
 - model: beam
-  model_id: beam-free
+  model_id: beam-contributor
   api_type: openai
   base_url: https://opencode.ai/inference/go/openai/v1
   prices:
@@ -674,7 +710,7 @@ offerings:
     output: 0.0
     status: published
     source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
+    date: '2026-12-04'
 - model: claude-haiku-5-5
   model_id: claude-haiku-5-5
   api_type: anthropic
@@ -786,6 +822,17 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
+- model: glm-5.4
+  model_id: glm-5.4
+  api_type: openai
+  base_url: https://opencode.ai/inference/go/openai/v1
+  prices:
+    input: 1.4
+    cached_input: 0.26
+    output: 4.4
+    status: published
+    source: https://opencode.ai/inference/go/v1/models
+    date: '2026-12-04'
 - model: gpt-5.6-luna
   model_id: gpt-5.6-luna
   api_type: openai-responses
@@ -978,6 +1025,17 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
+- model: minimax-m4
+  model_id: minimax-m4
+  api_type: openai
+  base_url: https://opencode.ai/inference/go/openai/v1
+  prices:
+    input: 0.8
+    cached_input: 0.05
+    output: 3.1
+    status: published
+    source: https://opencode.ai/inference/go/v1/models
+    date: '2026-12-04'
 - model: muse-spark-1.2
   model_id: muse-spark-1.2-contributor
   api_type: openai-responses
