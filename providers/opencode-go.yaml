@@ -78,6 +78,7 @@ plans:
       minimax-m4:
         value_budget: 3.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -147,6 +148,7 @@ plans:
       minimax-m4:
         value_budget: 7.5
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -216,12 +218,13 @@ plans:
       minimax-m4:
         value_budget: 15.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   price:
     amount: 10.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-07'
+  date: '2026-12-09'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -300,6 +303,7 @@ plans:
       minimax-m4:
         value_budget: 12.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -369,6 +373,7 @@ plans:
       minimax-m4:
         value_budget: 30.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -438,12 +443,13 @@ plans:
       minimax-m4:
         value_budget: 60.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   price:
     amount: 40.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-07'
+  date: '2026-12-09'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -522,6 +528,7 @@ plans:
       minimax-m4:
         value_budget: 4.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -591,6 +598,7 @@ plans:
       minimax-m4:
         value_budget: 10.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -660,12 +668,13 @@ plans:
       minimax-m4:
         value_budget: 20.0
       subq-savant-1.4-free: {}
+      muse-ember-1.1-free: {}
   price:
     amount: 20.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-07'
+  date: '2026-12-09'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -987,6 +996,17 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-12-04'
+- model: muse-ember-1.1
+  model_id: muse-ember-1.1-free
+  api_type: openai-responses
+  base_url: https://opencode.ai/inference/go/openai/v1
+  prices:
+    input: 0.0
+    cached_input: 0.0
+    output: 0.0
+    status: published
+    source: https://opencode.ai/inference/go/v1/models
+    date: '2026-12-09'
 - model: muse-spark-1.2
   model_id: muse-spark-1.2-contributor
   api_type: openai-responses
