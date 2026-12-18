@@ -23,10 +23,6 @@ plans:
         value_budget: 40.0
       grok-4.7:
         value_budget: 3.0
-      muse-spark-1.2-contributor:
-        value_budget: 12.0
-      muse-spark-1.3-contributor:
-        value_budget: 12.0
       glm-5.3-flash:
         value_budget: 12.0
       gpt-5.6-luna:
@@ -78,7 +74,10 @@ plans:
       minimax-m4:
         value_budget: 3.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 12.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 4.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -93,10 +92,6 @@ plans:
         value_budget: 100.0
       grok-4.7:
         value_budget: 7.5
-      muse-spark-1.2-contributor:
-        value_budget: 30.0
-      muse-spark-1.3-contributor:
-        value_budget: 30.0
       glm-5.3-flash:
         value_budget: 30.0
       gpt-5.6-luna:
@@ -148,7 +143,10 @@ plans:
       minimax-m4:
         value_budget: 7.5
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 30.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 10.0
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -163,10 +161,6 @@ plans:
         value_budget: 200.0
       grok-4.7:
         value_budget: 15.0
-      muse-spark-1.2-contributor:
-        value_budget: 60.0
-      muse-spark-1.3-contributor:
-        value_budget: 60.0
       glm-5.3-flash:
         value_budget: 60.0
       gpt-5.6-luna:
@@ -218,13 +212,16 @@ plans:
       minimax-m4:
         value_budget: 15.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 60.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 20.0
   price:
     amount: 10.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-09'
+  date: '2026-12-18'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -248,10 +245,6 @@ plans:
         value_budget: 80.0
       grok-4.7:
         value_budget: 12.0
-      muse-spark-1.2-contributor:
-        value_budget: 24.0
-      muse-spark-1.3-contributor:
-        value_budget: 24.0
       glm-5.3-flash:
         value_budget: 36.0
       gpt-5.6-luna:
@@ -303,7 +296,10 @@ plans:
       minimax-m4:
         value_budget: 12.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 48.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 16.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -318,10 +314,6 @@ plans:
         value_budget: 200.0
       grok-4.7:
         value_budget: 30.0
-      muse-spark-1.2-contributor:
-        value_budget: 60.0
-      muse-spark-1.3-contributor:
-        value_budget: 60.0
       glm-5.3-flash:
         value_budget: 90.0
       gpt-5.6-luna:
@@ -373,7 +365,10 @@ plans:
       minimax-m4:
         value_budget: 30.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 120.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 40.0
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -388,10 +383,6 @@ plans:
         value_budget: 400.0
       grok-4.7:
         value_budget: 60.0
-      muse-spark-1.2-contributor:
-        value_budget: 120.0
-      muse-spark-1.3-contributor:
-        value_budget: 120.0
       glm-5.3-flash:
         value_budget: 180.0
       gpt-5.6-luna:
@@ -443,13 +434,16 @@ plans:
       minimax-m4:
         value_budget: 60.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 240.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 80.0
   price:
     amount: 40.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-09'
+  date: '2026-12-18'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -473,10 +467,6 @@ plans:
         value_budget: 41.0
       grok-4.7:
         value_budget: 4.0
-      muse-spark-1.2-contributor:
-        value_budget: 13.0
-      muse-spark-1.3-contributor:
-        value_budget: 13.0
       glm-5.3-flash:
         value_budget: 13.0
       gpt-5.6-luna:
@@ -528,7 +518,10 @@ plans:
       minimax-m4:
         value_budget: 4.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 13.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 5.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -543,10 +536,6 @@ plans:
         value_budget: 102.5
       grok-4.7:
         value_budget: 10.0
-      muse-spark-1.2-contributor:
-        value_budget: 32.5
-      muse-spark-1.3-contributor:
-        value_budget: 32.5
       glm-5.3-flash:
         value_budget: 32.5
       gpt-5.6-luna:
@@ -598,7 +587,10 @@ plans:
       minimax-m4:
         value_budget: 10.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 32.5
+      deepseek-v4.1-flash-fast:
+        value_budget: 12.5
   - kind: rolling_window
     label: monthly
     duration: 720h
@@ -613,10 +605,6 @@ plans:
         value_budget: 205.0
       grok-4.7:
         value_budget: 20.0
-      muse-spark-1.2-contributor:
-        value_budget: 65.0
-      muse-spark-1.3-contributor:
-        value_budget: 65.0
       glm-5.3-flash:
         value_budget: 65.0
       gpt-5.6-luna:
@@ -668,13 +656,16 @@ plans:
       minimax-m4:
         value_budget: 20.0
       subq-savant-1.4-free: {}
-      muse-ember-1.1-free: {}
+      muse-ember-1.1:
+        value_budget: 65.0
+      deepseek-v4.1-flash-fast:
+        value_budget: 25.0
   price:
     amount: 20.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-09'
+  date: '2026-12-18'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -761,6 +752,31 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
+- model: deepseek-v4.1-flash-fast
+  model_id: deepseek-v4.1-flash-fast
+  api_type: openai
+  base_url: https://opencode.ai/inference/go/openai/v1
+  prices:
+    input: 0.3
+    cached_input: 0.006
+    output: 1.2
+    peak:
+    - hours:
+      - 01:00-04:00
+      - 06:00-10:00
+      timezone: UTC
+      days:
+      - mon
+      - tue
+      - wed
+      - thu
+      - fri
+      input: 0.6
+      cached_input: 0.012
+      output: 2.4
+    status: published
+    source: https://opencode.ai/inference/go/v1/models
+    date: '2026-12-18'
 - model: gemini-4-argon
   model_id: gemini-4-argon
   api_type: gemini
@@ -997,38 +1013,16 @@ offerings:
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-12-04'
 - model: muse-ember-1.1
-  model_id: muse-ember-1.1-free
+  model_id: muse-ember-1.1
   api_type: openai-responses
   base_url: https://opencode.ai/inference/go/openai/v1
   prices:
-    input: 0.0
-    cached_input: 0.0
-    output: 0.0
-    status: published
-    source: https://opencode.ai/inference/go/v1/models
-    date: '2026-12-09'
-- model: muse-spark-1.2
-  model_id: muse-spark-1.2-contributor
-  api_type: openai-responses
-  base_url: https://opencode.ai/inference/go/openai/v1
-  prices:
-    input: 0.1
+    input: 0.07
     cached_input: 0.002
-    output: 0.2
+    output: 0.35
     status: published
     source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
-- model: muse-spark-1.3
-  model_id: muse-spark-1.3-contributor
-  api_type: openai-responses
-  base_url: https://opencode.ai/inference/go/openai/v1
-  prices:
-    input: 0.1
-    cached_input: 0.002
-    output: 0.2
-    status: published
-    source: https://opencode.ai/inference/go/v1/models
-    date: '2026-11-25'
+    date: '2026-12-18'
 - model: qwen3-embedding-8b
   model_id: qwen3-embedding-8b
   api_type: openai
