@@ -78,6 +78,10 @@ plans:
         value_budget: 12.0
       deepseek-v4.1-flash-fast:
         value_budget: 4.0
+      glm-5.3-fast:
+        value_budget: 4.0
+      kimi-k3.1-pro-fast:
+        value_budget: 4.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -146,6 +150,10 @@ plans:
       muse-ember-1.1:
         value_budget: 30.0
       deepseek-v4.1-flash-fast:
+        value_budget: 10.0
+      glm-5.3-fast:
+        value_budget: 10.0
+      kimi-k3.1-pro-fast:
         value_budget: 10.0
   - kind: rolling_window
     label: monthly
@@ -216,12 +224,16 @@ plans:
         value_budget: 60.0
       deepseek-v4.1-flash-fast:
         value_budget: 20.0
+      glm-5.3-fast:
+        value_budget: 20.0
+      kimi-k3.1-pro-fast:
+        value_budget: 20.0
   price:
     amount: 10.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-18'
+  date: '2026-12-21'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -300,6 +312,10 @@ plans:
         value_budget: 48.0
       deepseek-v4.1-flash-fast:
         value_budget: 16.0
+      glm-5.3-fast:
+        value_budget: 16.0
+      kimi-k3.1-pro-fast:
+        value_budget: 16.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -368,6 +384,10 @@ plans:
       muse-ember-1.1:
         value_budget: 120.0
       deepseek-v4.1-flash-fast:
+        value_budget: 40.0
+      glm-5.3-fast:
+        value_budget: 40.0
+      kimi-k3.1-pro-fast:
         value_budget: 40.0
   - kind: rolling_window
     label: monthly
@@ -438,12 +458,16 @@ plans:
         value_budget: 240.0
       deepseek-v4.1-flash-fast:
         value_budget: 80.0
+      glm-5.3-fast:
+        value_budget: 80.0
+      kimi-k3.1-pro-fast:
+        value_budget: 80.0
   price:
     amount: 40.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-18'
+  date: '2026-12-21'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -522,6 +546,10 @@ plans:
         value_budget: 13.0
       deepseek-v4.1-flash-fast:
         value_budget: 5.0
+      glm-5.3-fast:
+        value_budget: 5.0
+      kimi-k3.1-pro-fast:
+        value_budget: 5.0
   - kind: rolling_window
     label: weekly
     duration: 168h
@@ -590,6 +618,10 @@ plans:
       muse-ember-1.1:
         value_budget: 32.5
       deepseek-v4.1-flash-fast:
+        value_budget: 12.5
+      glm-5.3-fast:
+        value_budget: 12.5
+      kimi-k3.1-pro-fast:
         value_budget: 12.5
   - kind: rolling_window
     label: monthly
@@ -660,12 +692,16 @@ plans:
         value_budget: 65.0
       deepseek-v4.1-flash-fast:
         value_budget: 25.0
+      glm-5.3-fast:
+        value_budget: 25.0
+      kimi-k3.1-pro-fast:
+        value_budget: 25.0
   price:
     amount: 20.0
     period: month
   status: published
   source: https://opencode.ai/inference/go/v1/models
-  date: '2026-12-18'
+  date: '2026-12-21'
   note: 'Each window is shared by every model, each weighing by its own budget: 20%, 50% and 100% of its
     published monthly limit for the 5-hour, weekly and monthly windows. The window''s own budget is the
     plan''s most common monthly limit, at the same share. The 5-hour window opens on the first request,
@@ -809,6 +845,17 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
+- model: glm-5.3-fast
+  model_id: glm-5.3-fast
+  api_type: openai
+  base_url: https://opencode.ai/inference/go/openai/v1
+  prices:
+    input: 2.8
+    cached_input: 0.52
+    output: 8.8
+    status: published
+    source: https://opencode.ai/inference/go/v1/models
+    date: '2026-12-21'
 - model: glm-5.3-flash
   model_id: glm-5.3-flash
   api_type: openai
@@ -940,6 +987,18 @@ offerings:
     status: published
     source: https://opencode.ai/inference/go/v1/models
     date: '2026-11-25'
+- model: kimi-k3.1-pro-fast
+  model_id: kimi-k3.1-pro-fast
+  api_type: openai
+  base_url: https://opencode.ai/inference/go/openai/v1
+  prices:
+    input: 4.0
+    cached_input: 0.4
+    cache_write: 4.0
+    output: 20.0
+    status: published
+    source: https://opencode.ai/inference/go/v1/models
+    date: '2026-12-21'
 - model: longcat-2.5
   model_id: longcat-2.5
   api_type: openai
