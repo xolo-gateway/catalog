@@ -9,12 +9,12 @@ offerings:
 - model: deepseek-v4-pro
   model_id: deepseek/deepseek-v4-pro
   prices:
-    input: 1.358
-    cached_input: 0.124
-    output: 2.716
+    input: 1.3
+    cached_input: 0.1
+    output: 2.6
     status: estimated
     source: https://openrouter.ai/api/v1/models/deepseek/deepseek-v4-pro/endpoints
-    date: '2026-12-18'
+    date: '2027-01-02'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -24,21 +24,21 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
-    value: 393216
+    value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-12-18'
+    date: '2027-01-02'
 - model: deepseek-v4.1-flash
   model_id: deepseek/deepseek-v4.1-flash
   prices:
     input: 0.195
     cached_input: 0.006
-    output: 0.78
+    output: 0.72
     status: estimated
     source: https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints
-    date: '2026-12-28'
+    date: '2027-01-02'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -48,7 +48,7 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
@@ -72,12 +72,12 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: longcat-2.0
   model_id: meituan/longcat-2.0
   prices:
@@ -120,12 +120,12 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: muse-spark-1.3
   model_id: meta/muse-spark-1.3
   prices:
@@ -144,12 +144,12 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: minimax-m3
   model_id: minimax/minimax-m3
   prices:
@@ -168,12 +168,12 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 512000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: minimax-m3.1-flash
   model_id: minimax/minimax-m3.1-flash
   prices:
@@ -192,12 +192,12 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 524288
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: kimi-k2.7-code
   model_id: moonshotai/kimi-k2.7-code
   prices:
@@ -216,12 +216,12 @@ offerings:
     value: 262144
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 235929
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: kimi-k3
   model_id: moonshotai/kimi-k3
   prices:
@@ -240,21 +240,21 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: kimi-k3.1-pro
   model_id: moonshotai/kimi-k3.1-pro
   prices:
     input: 1.9
-    cached_input: 0.19
-    output: 9.5
+    cached_input: 0.2
+    output: 10.0
     status: estimated
     source: https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints
-    date: '2026-12-28'
+    date: '2027-01-02'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -264,7 +264,7 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
@@ -289,12 +289,12 @@ offerings:
     value: 1050000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 128000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: gpt-6-luna
   model_id: openai/gpt-6-luna
   prices:
@@ -314,12 +314,12 @@ offerings:
     value: 1050000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 128000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: qwen3.7-plus
   model_id: qwen/qwen3.7-plus
   prices:
@@ -339,12 +339,12 @@ offerings:
     value: 1000000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 131072
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: qwen3.8-flash
   model_id: qwen/qwen3.8-flash
   prices:
@@ -364,12 +364,12 @@ offerings:
     value: 1000000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 131072
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: step-5-preview
   model_id: stepfun/step-5-preview
   prices:
@@ -461,12 +461,12 @@ offerings:
     value: 500000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 450000
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: mimo-v2.5
   model_id: xiaomi/mimo-v2.5
   prices:
@@ -538,7 +538,7 @@ offerings:
     value: 131072
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: mimo-v2.6-pro
   model_id: xiaomi/mimo-v2.6-pro
   prices:
@@ -562,7 +562,7 @@ offerings:
     value: 131072
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: glm-5.2
   model_id: z-ai/glm-5.2
   prices:
@@ -581,21 +581,21 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: glm-5.3
   model_id: z-ai/glm-5.3
   prices:
     input: 0.75
-    cached_input: 0.145
-    output: 3.15
+    cached_input: 0.14
+    output: 3.3
     status: estimated
     source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints
-    date: '2026-12-28'
+    date: '2027-01-02'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -605,21 +605,21 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
 - model: glm-5.3-flash
   model_id: z-ai/glm-5.3-flash
   prices:
-    input: 0.1275
-    cached_input: 0.024
-    output: 0.4
+    input: 0.12375
+    cached_input: 0.02575
+    output: 0.4125
     status: estimated
     source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints
-    date: '2026-12-28'
+    date: '2027-01-02'
     note: 'Median of the prices of the providers OpenRouter serves this model through at the standard
       tier (every tier when it has none), a provider with a current incident included; a cache price only
       when at least half of them state one. A request is billed at the price of the provider it reaches,
@@ -629,7 +629,7 @@ offerings:
     value: 1048576
     status: published
     source: https://openrouter.ai/api/v1/models
-    date: '2026-11-30'
+    date: '2027-01-02'
   output_window:
     value: 943718
     status: published
